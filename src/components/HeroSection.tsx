@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import {
+  Download,
   ExternalLink,
   ShieldCheck,
   CheckCircle2,
@@ -14,11 +15,15 @@ import {
 interface HeroSectionProps {
   figmaUrl: string;
   behanceUrl: string;
+  apkDownloadUrl?: string;
+  releaseVersion?: string;
 }
 
 export const HeroSection: React.FC<HeroSectionProps> = ({
   figmaUrl,
   behanceUrl,
+  apkDownloadUrl = 'https://github.com/QuickAttend-Team/QuickAttend/releases/latest',
+  releaseVersion = 'v1.0.0',
 }) => {
   // Trạng thái mô phỏng tương tác kết nối giữa Giảng viên (Host) và Sinh viên (Guest)
   const [attended, setAttended] = useState<boolean>(false);
@@ -46,6 +51,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       <div className="hero__ambient_glow_02" aria-hidden="true"></div>
 
       <div className="hero__container_01">
+        {/* Release Status Badge */}
+       {/*  <div className="hero__badge_01">
+          <span className="hero__badge_dot_01" />
+          <span className="hero__badge_text_01">
+            Phiên bản phát hành {releaseVersion} • Hỗ trợ Android 13 (API 33)
+          </span>
+        </div>
+ */}
         {/* Main Headline */}
         <h1 className="hero__title_01">
           Điểm danh trong 1 giây.<br className="hero__title_br_01" />
@@ -54,20 +67,31 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
         {/* Subtitle */}
         <p className="hero__subtitle_01">
-          QuickAttend tích hợp GPS Geofence, cơ chế khóa 1 máy cho 1 sinh viên và bàn giao quyền phiên dạy tức thì. Tiết kiệm 15 phút mỗi giờ giảng đường.
+          QuickAttend tích hợp GPS Geofence, 1 máy cho mỗi 1 sinh viên, đồng bộ ngoại tuyến và bàn giao quyền phiên dạy tức thì.
         </p>
 
-        {/* 2 Main Big Call-to-Action Buttons */}
+        {/* Main Call-to-Action Buttons */}
         <div className="hero__cta_group_01">
+          <a
+            href={apkDownloadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero__cta_button_primary_01"
+            id="btn-download-apk-hero"
+          >
+            <Download size={18} />
+            <span>Tải xuống Android APK ({releaseVersion})</span>
+          </a>
+
           <a
             href={figmaUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hero__cta_button_primary_01"
+            className="hero__cta_button_secondary_01"
             id="btn-figma-hero"
           >
-            <span>Dùng thử Figma Prototype</span>
-            <ExternalLink size={18} />
+            <span>Figma Prototype</span>
+            <ExternalLink size={16} />
           </a>
 
           <a
@@ -77,8 +101,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             className="hero__cta_button_secondary_01"
             id="btn-behance-hero"
           >
-            <span>Xem Case Study Behance</span>
-            <ExternalLink size={18} />
+            <span>Behance Case Study</span>
+            <ExternalLink size={16} />
           </a>
         </div>
 
@@ -107,7 +131,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           {/* Ambient Status Chip Floater Left */}
           <div className="hero__floater_chip_01">
             <span className="hero__floater_pulse_01"></span>
-            <span className="hero__floater_text_01">Geofence: Bán kính 30m Hợp lệ</span>
+            <span className="hero__floater_text_01">Geofence: Bán kính 50m Hợp lệ</span>
           </div>
 
           {/* Ambient Status Chip Floater Right */}
@@ -151,7 +175,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <p className="hero__subject_meta_01">Phòng H6-602 • Thứ Tư, Ca 2</p>
               <div className="hero__geofence_tag_01">
                 <Radio size={14} className="hero__geofence_icon_01" />
-                <span>Geofence GPS: 30 mét quanh phòng học</span>
+                <span>Geofence GPS: 50 mét quanh phòng học</span>
               </div>
             </div>
 
@@ -228,7 +252,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <div className="hero__verification_info_01">
                 <span className="hero__verification_title_01">Định vị GPS phòng học</span>
                 <span className="hero__verification_desc_01">
-                  Khoảng cách: <strong>8.4m</strong> (Bán kính hợp lệ: 30m)
+                  Khoảng cách: <strong>8.4m</strong> (Bán kính hợp lệ: 50m)
                 </span>
               </div>
               <span className="hero__verification_badge_01">HỢP LỆ</span>
@@ -269,7 +293,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </button>
               <p className="hero__student_hint_01">
                 {attended
-                  ? 'Thời gian ghi nhận: 09:41:12 • Đã đồng bộ cổng đào tạo'
+                  ? 'Thời gian ghi nhận: 09:41:12 • Đã đồng bộ lên máy chủ QuickAttend'
                   : 'Bấm nút trên để thử nghiệm tính năng điểm danh'}
               </p>
               {attended && (

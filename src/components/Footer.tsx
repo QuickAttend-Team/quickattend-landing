@@ -1,5 +1,5 @@
 import React from "react";
-import { Users, BookOpen } from "lucide-react";
+import { Users, BookOpen, Download } from "lucide-react";
 import type { TeamMember } from "../types";
 import logoImg from "../assets/logo.png";
 
@@ -23,10 +23,14 @@ function GithubIcon({ size = 16 }: { size?: number }) {
 
 interface FooterProps {
   wikiUrl?: string;
+  repoUrl?: string;
+  apkDownloadUrl?: string;
 }
 
 export const Footer: React.FC<FooterProps> = ({
   wikiUrl = "https://github.com/QuickAttend-Team/QuickAttend/wiki",
+  repoUrl = "https://github.com/QuickAttend-Team/QuickAttend",
+  apkDownloadUrl = "https://github.com/QuickAttend-Team/QuickAttend/releases/latest",
 }) => {
   const teamMembers: TeamMember[] = [
     {
@@ -71,10 +75,30 @@ export const Footer: React.FC<FooterProps> = ({
             </p>
             <div className="footer__github_link_wrap_01">
               <a
-                href={wikiUrl}
+                href={apkDownloadUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer__github_btn_01 footer__github_btn_wiki_01"
+                title="Tải xuống Android APK (GitHub Release)"
+              >
+                <Download size={16} />
+                <span>Tải Android APK (GitHub Release)</span>
+              </a>
+              <a
+                href={repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__github_btn_01"
+                title="Mã nguồn ứng dụng QuickAttend"
+              >
+                <GithubIcon size={16} />
+                <span>GitHub Repository (QuickAttend)</span>
+              </a>
+              <a
+                href={wikiUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__github_btn_01"
                 title="Tài liệu kiến trúc & Báo cáo đồ án Wiki"
               >
                 <BookOpen size={16} />
@@ -88,7 +112,7 @@ export const Footer: React.FC<FooterProps> = ({
                 title="Mã nguồn Landing Page"
               >
                 <GithubIcon size={16} />
-                <span>Repository (quickattend-landing)</span>
+                <span>Landing Page Repo</span>
               </a>
             </div>
           </div>
