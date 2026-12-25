@@ -21,10 +21,10 @@ export const WorkflowSection: React.FC = () => {
     },
     {
       number: '3',
-      title: 'Tự động đồng bộ số liệu',
+      title: 'Cập nhật sĩ số & Đồng bộ ngoại tuyến',
       description:
-        'Dữ liệu lập tức đồng bộ về hệ thống đào tạo tín chỉ, giảng viên tải file Excel/PDF gửi phòng đào tạo ngay khi tan lớp.',
-      badgeText: 'Đồng bộ Portal Đại học',
+        'Danh sách sinh viên có mặt hiển thị trực tiếp trên màn hình giảng viên. Khi mất mạng, bản ghi được lưu an toàn vào hàng đợi ngoại tuyến (Offline Queue) và tự động đồng bộ khi có mạng lại.',
+      badgeText: 'Realtime & Offline Queue',
       icon: RefreshCw,
     },
   ];

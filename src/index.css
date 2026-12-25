@@ -56,6 +56,9 @@ html {
   font-family: var(--font-family);
   background-color: var(--color-canvas);
   color: var(--color-text-primary);
+  overflow-x: clip;
+  max-width: 100%;
+  touch-action: pan-y;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -63,8 +66,16 @@ html {
 body {
   min-height: 100vh;
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+  touch-action: pan-y;
   background-color: var(--color-canvas);
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 a {
