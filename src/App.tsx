@@ -17,7 +17,7 @@ const RELEASE_VERSION = 'v1.0.1';
 const DEFAULT_APK_URL = 'https://github.com/QuickAttend-Team/QuickAttend/releases/latest';
 const DEFAULT_REPO_URL = 'https://github.com/QuickAttend-Team/QuickAttend';
 const DEFAULT_ISSUES_URL = 'https://github.com/QuickAttend-Team/QuickAttend/issues/new';
-const DEFAULT_FEEDBACK_URL = 'https://github.com/QuickAttend-Team/QuickAttend/issues';
+const DEFAULT_FEEDBACK_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScvWamEe1AetIMh-UtWjLjxYv9QupSzPy3G4Ih8cbQVeaUJOA/viewform?usp=header';
 const DEFAULT_FIGMA_URL = 'https://www.figma.com/proto/8xurgCtCj8ft46yGnAIMkU/QuickAttend?node-id=3-365&p=f&t=SxWYwvveouxwpJ6b-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A365&show-proto-sidebar=1';
 const DEFAULT_BEHANCE_URL = 'https://www.behance.net/gallery/259027739/QuickAttend-Dim-danh-mt-chm';
 const DEFAULT_WIKI_URL = 'https://github.com/QuickAttend-Team/QuickAttend/wiki';
