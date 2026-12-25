@@ -2772,11 +2772,12 @@
 
 .screenshots__frame_01 {
   width: 100%;
-  aspect-ratio: 9 / 19;
+  aspect-ratio: 9 / 20;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  background-color: var(--color-surface-slate-hero);
-  border: 1px solid var(--color-border-dark);
+  background-color: #f8fafc;
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2785,7 +2786,7 @@
 .screenshots__img_01 {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 

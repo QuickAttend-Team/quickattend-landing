@@ -8,7 +8,7 @@ interface FeedbackSectionProps {
 
 export const FeedbackSection: React.FC<FeedbackSectionProps> = ({
   githubIssuesUrl = 'https://github.com/QuickAttend-Team/QuickAttend/issues/new',
-  feedbackFormUrl = 'https://github.com/QuickAttend-Team/QuickAttend/issues',
+  feedbackFormUrl = 'https://docs.google.com/forms/d/e/1FAIpQLScvWamEe1AetIMh-UtWjLjxYv9QupSzPy3G4Ih8cbQVeaUJOA/viewform?usp=header',
 }) => {
   return (
     <section

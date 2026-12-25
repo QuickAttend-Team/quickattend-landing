@@ -17,13 +17,13 @@ export const TestimonialSection: React.FC = () => {
             toàn nhờ cơ chế khóa máy kết hợp hàng rào Geofence.”
           </p>
           <div className="testimonial__author_box_01">
-            <div className="testimonial__avatar_01">QT</div>
+            <div className="testimonial__avatar_01">VA</div>
             <div className="testimonial__author_info_01">
               <div className="testimonial__author_name_01">
-                PGS. TS. Quản Thành Thơ
+                GV. Nguyễn Văn A
               </div>
               <div className="testimonial__author_title_01">
-                Khoa Khoa Học và Kỹ thuật Máy Tính - Trường Đại học Bách Khoa - ĐHQG-HCM
+                Trường Đại học Bách Khoa - ĐHQG-HCM
               </div>
             </div>
           </div>
