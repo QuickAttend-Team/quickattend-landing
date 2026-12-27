@@ -16,32 +16,36 @@ const SCREENSHOT_ITEMS: ScreenshotItem[] = [
     title: 'Quản lý mẫu ca học',
     roleTag: 'GIẢNG VIÊN (HOST)',
     caption: 'Danh sách mẫu điểm danh lưu sẵn GPS (20m/50m/100m), mở phiên 1-chạm và bàn giao quyền dạy thay.',
-    src: './screenshots/host-dashboard.png',
-    fileHint: 'public/screenshots/host-dashboard.png',
+    /* Old: src: './screenshots/host-dashboard.png', fileHint: 'public/screenshots/host-dashboard.png' */
+    src: './screenshots/host-dashboard.jpg',
+    fileHint: 'public/screenshots/host-dashboard.jpg',
   },
   {
     id: 'active-session',
     title: 'Phiên điểm danh đang mở',
     roleTag: 'GIẢNG VIÊN (HOST)',
     caption: 'Mã phiên 6 số, mã QR phóng to, đồng hồ đếm ngược đồng bộ Server và nút gia hạn +5 phút.',
-    src: './screenshots/active-session.png',
-    fileHint: 'public/screenshots/active-session.png',
+    /* Old: src: './screenshots/active-session.png', fileHint: 'public/screenshots/active-session.png' */
+    src: './screenshots/active-session.jpg',
+    fileHint: 'public/screenshots/active-session.jpg',
   },
   {
     id: 'guest-checkin',
     title: 'Điểm danh 1-chạm GPS',
     roleTag: 'SINH VIÊN (GUEST)',
     caption: 'Xác thực tọa độ GPS thời gian thực, khóa Hardware UUID 1 máy/1 SV và xem lịch sử điểm danh.',
-    src: './screenshots/guest-checkin.png',
-    fileHint: 'public/screenshots/guest-checkin.png',
+    /* Old: src: './screenshots/guest-checkin.png', fileHint: 'public/screenshots/guest-checkin.png' */
+    src: './screenshots/guest-checkin.jpg',
+    fileHint: 'public/screenshots/guest-checkin.jpg',
   },
   {
     id: 'offline-sync',
     title: 'Quét QR & Offline Queue',
     roleTag: 'SINH VIÊN (GUEST)',
     caption: 'Quét mã QR / nhập mã phiên thủ công, tự động lưu cục bộ khi mất mạng và đồng bộ khi có mạng lại.',
-    src: './screenshots/offline-sync.png',
-    fileHint: 'public/screenshots/offline-sync.png',
+    /* Old: src: './screenshots/offline-sync.png', fileHint: 'public/screenshots/offline-sync.png' */
+    src: './screenshots/offline-sync.jpg',
+    fileHint: 'public/screenshots/offline-sync.jpg',
   },
 ];
 
