@@ -107,7 +107,8 @@ export const CtaBannerSection: React.FC<CtaBannerSectionProps> = ({
                       Khung Mockup 3D sẵn sàng
                     </span>
                     <code className="cta-banner__phone_placeholder_hint_01">
-                      public/screenshots/cta-phone-mockup.png
+                      {/* Old: public/screenshots/cta-phone-mockup.png */}
+                      public/screenshots/cta-phone-mockup.jpg
                     </code>
                   </div>
                 )}

@@ -417,24 +417,200 @@
   margin-top: 0.3rem;
 }
 
-/* Dual Phone Mockups Showcase */
-.hero__showcase_container_01 {
+/* Dual Phone Screenshots Showcase (Option 1: Synced Dual-Device) */
+.hero__showcase_wrapper_01 {
   width: 100%;
   max-width: 980px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.hero__showcase_container_01 {
+  width: 100%;
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2rem;
-  margin-top: 1rem;
+  gap: 1.75rem;
 }
 
 @media (min-width: 960px) {
   .hero__showcase_container_01 {
     flex-direction: row;
-    align-items: stretch;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
   }
+}
+
+.hero__device_column_01 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  max-width: 304px;
+}
+
+.hero__device_role_badge_01 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.45px;
+}
+
+.hero__device_role_badge_host_01 {
+  background-color: var(--color-surface-slate-hero);
+  color: var(--color-text-on-dark);
+  box-shadow: 0 8px 20px rgba(18, 19, 22, 0.14);
+}
+
+.hero__device_role_badge_guest_01 {
+  background-color: var(--color-status-active-light);
+  color: var(--color-status-active-hover);
+  border: 1px solid rgba(16, 185, 129, 0.22);
+}
+
+.hero__device_role_dot_01 {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-status-active);
+  box-shadow: 0 0 8px var(--color-status-active);
+}
+
+.hero__device_role_icon_01 {
+  color: var(--color-status-active);
+  flex-shrink: 0;
+}
+
+.hero__device_frame_01 {
+  width: 100%;
+  padding: 8px;
+  border-radius: 34px;
+  background-color: var(--color-surface-slate-hero);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 24px 56px rgba(18, 19, 22, 0.18), 0 4px 12px rgba(18, 19, 22, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero__device_frame_01:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 64px rgba(18, 19, 22, 0.22), 0 6px 16px rgba(18, 19, 22, 0.1);
+}
+
+.hero__device_img_01 {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 26px;
+  background-color: var(--color-surface-white);
+}
+
+/* Center Realtime Sync Bridge */
+.hero__sync_bridge_01 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 960px) {
+  .hero__sync_bridge_01 {
+    flex-direction: row;
+    margin-top: 2rem;
+  }
+}
+
+.hero__sync_line_01 {
+  width: 2px;
+  height: 18px;
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.15), rgba(16, 185, 129, 0.65));
+  border-radius: var(--radius-full);
+}
+
+@media (min-width: 960px) {
+  .hero__sync_line_01 {
+    width: 28px;
+    height: 2px;
+    background: linear-gradient(90deg, rgba(16, 185, 129, 0.2), rgba(16, 185, 129, 0.75));
+  }
+}
+
+.hero__sync_pill_01 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-white);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+  box-shadow: 0 12px 28px rgba(18, 19, 22, 0.08);
+}
+
+.hero__sync_icon_01 {
+  color: var(--color-status-active);
+  flex-shrink: 0;
+}
+
+.hero__sync_text_group_01 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.25;
+}
+
+.hero__sync_label_01 {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.hero__sync_time_01 {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-status-active-hover);
+}
+
+/* Verification Trust Chips Row (below devices, never overlaps) */
+.hero__trust_chips_01 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.hero__trust_chip_01 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: var(--color-surface-white);
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-full);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.hero__trust_chip_02 {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: var(--color-surface-slate-hero);
+  color: var(--color-text-on-dark);
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-full);
+  box-shadow: 0 10px 26px rgba(18, 19, 22, 0.16);
 }
 
 /* Ambient Floating Chips */
